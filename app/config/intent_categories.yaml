@@ -1,0 +1,41 @@
+canonical_intents:
+  lead_generation:
+    label: "Lead Generation"
+    aliases:
+      - "Lead Generation"
+  new_sales_opportunity:
+    label: "New Sales Opportunity"
+    aliases:
+      - "New Sales Opportunity"
+      - "New Opportunity Generation"
+  customer_query_about_product:
+    label: "Customer query about product"
+    aliases:
+      - "Customer Query"
+      - "Customer query about product"
+      - "Customer query"
+  service_issue_reporting:
+    label: "Service related issue reporting"
+    aliases:
+      - "Service Issue"
+      - "Service related issue reporting"
+      - "Service Related to Issue"
+  product_issue_reporting:
+    label: "Product related issue reporting"
+    aliases:
+      - "Product Issue"
+      - "Product related issue reporting"
+      - "Product Related to issue"
+  sales_enquiry_about_product:
+    label: "Sales enquiry about product"
+    aliases:
+      - "Sales Enquiry"
+      - "Sales enquiry about product"
+      - "Sales Enquiry about Product"
+  upsell_crosssell_opportunity:
+    label: "Upsell and crosssell opportunity"
+    aliases:
+      - "Upsell/Cross Sell"
+      - "Upsell and Cross Sell Opportunity"
+      - "Upsell and crosssell opportunity"
+      - "Upsell/Cross-sell"

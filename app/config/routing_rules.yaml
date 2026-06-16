@@ -1,0 +1,97 @@
+routing_rules:
+  lead_generation:
+    positive:
+    - knowledge_base_agent
+    - lead_capture_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - lead_capture_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - lead_capture_agent
+    - service_request_agent
+    - presentation_agent
+  new_sales_opportunity:
+    positive:
+    - knowledge_base_agent
+    - sales_notification_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - sales_notification_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - sales_notification_agent
+    - service_request_agent
+    - presentation_agent
+  customer_query_about_product:
+    positive:
+    - knowledge_base_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - service_request_agent
+    - presentation_agent
+  service_issue_reporting:
+    positive:
+    - knowledge_base_agent
+    - service_request_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - service_request_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - service_request_agent
+    - presentation_agent
+  product_issue_reporting:
+    positive:
+    - knowledge_base_agent
+    - product_feedback_agent
+    - service_request_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - product_feedback_agent
+    - service_request_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - product_feedback_agent
+    - service_request_agent
+    - presentation_agent
+  sales_enquiry_about_product:
+    positive:
+    - knowledge_base_agent
+    - sales_notification_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - sales_notification_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - sales_notification_agent
+    - service_request_agent
+    - presentation_agent
+  upsell_crosssell_opportunity:
+    positive:
+    - knowledge_base_agent
+    - upsell_crosssell_agent
+    - presentation_agent
+    neutral:
+    - knowledge_base_agent
+    - upsell_crosssell_agent
+    - presentation_agent
+    negative:
+    - knowledge_base_agent
+    - upsell_crosssell_agent
+    - service_request_agent
+    - presentation_agent

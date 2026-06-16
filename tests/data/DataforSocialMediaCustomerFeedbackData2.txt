@@ -1,0 +1,168 @@
+PostID,Category,UserType,Platform,Post,Comment,Mention,Likes,Shares,Hashtags,LeadScore
+P001,Lead Generation,Corporate Counsel,LinkedIn,"Looking for a legal guidance platform that can help our team stay current on regulatory changes.","Several colleagues recommended LexisNexis Practical Guidance.","@LexisNexis",124,18,"#LegalTech #Compliance #CorporateCounsel",92
+P002,Lead Generation,Law Firm Partner,X,"Our firm is evaluating legal research and drafting tools. Any recommendations?","Interested in practical guidance and templates.","@LegalInnovation",87,14,"#LegalResearch #LawFirm",89
+P003,Lead Generation,General Counsel,LinkedIn,"Budget approved for legal knowledge modernization this year.","Seeking demos from leading vendors.","@LexisNexis",143,22,"#LegalOps #Transformation",98
+P004,Lead Generation,Legal Operations Manager,Facebook,"Need a solution to reduce attorney research time.","Current process is too manual.","@LegalTechReview",74,8,"#LegalOps #Automation",88
+P005,Lead Generation,Compliance Officer,LinkedIn,"Exploring platforms that provide regulatory guidance and checklists.","Would appreciate recommendations.","@LexisNexis",95,12,"#Compliance #RegTech",91
+P006,Lead Generation,Corporate User,X,"Anyone using LexisNexis Practical Guidance for contract drafting?","Considering a pilot program.","@LexisNexis",56,6,"#ContractManagement",85
+P007,New Opportunity Generation,Legal Consultant,LinkedIn,"Several clients are asking for practical legal guidance solutions.","Potential consulting opportunity.","@LexisNexis",82,11,"#LegalConsulting",80
+P008,New Opportunity Generation,Influencer,X,"Seeing increased demand for legal workflow automation in mid-sized firms.","Interesting market trend.","@LegalTechDaily",164,27,"#LegalInnovation",78
+P009,New Opportunity Generation,Corporate Counsel,LinkedIn,"Expanding legal operations team next quarter.","Need scalable knowledge resources.","@LexisNexis",91,13,"#LegalOps",83
+P010,Customer Query,Attorney,X,"Does LexisNexis Practical Guidance cover employment law updates in all US states?","Trying to compare coverage.","@LexisNexis",42,4,"#EmploymentLaw",65
+P011,Customer Query,Paralegal,Facebook,"Can someone explain the difference between Practical Guidance and Lexis+?","Evaluating options.","@LexisNexis",37,3,"#LegalResearch",60
+P012,Customer Query,Corporate User,LinkedIn,"How often is Practical Guidance content updated?","Need current compliance information.","@LexisNexis",58,5,"#Compliance",68
+P013,Customer Query,Attorney,X,"Does the platform include drafting templates for commercial contracts?","Looking for examples.","@LexisNexis",44,4,"#Contracts",67
+P014,Customer Query,Legal Analyst,LinkedIn,"Are there APIs available for integrating Practical Guidance with internal systems?","Technical question.","@LexisNexis",71,9,"#LegalTech",72
+P015,Customer Query,Corporate Counsel,X,"What industries are best supported by Practical Guidance?","Seeking references.","@LexisNexis",48,5,"#CorporateCounsel",66
+P016,Service Issue,Attorney,X,"Experiencing slow search response times this morning.","Has anyone else noticed this?","@LexisNexisSupport",39,3,"#LegalTechSupport",45
+P017,Service Issue,Corporate User,LinkedIn,"Submitted a support request yesterday but have not received an update.","Need assistance.","@LexisNexisSupport",52,4,"#CustomerSupport",50
+P018,Service Issue,Law Firm Partner,Facebook,"Training session was rescheduled twice.","Hoping for better communication.","@LexisNexisSupport",47,3,"#ServiceExperience",42
+P019,Service Issue,Legal Operations Manager,X,"Unable to access training materials.","Looking for help.","@LexisNexisSupport",36,2,"#SupportIssue",48
+P020,Service Issue,Compliance Lead,LinkedIn,"Account onboarding process took longer than expected.","Needs improvement.","@LexisNexisSupport",41,4,"#CustomerExperience",47
+P021,Product Issue,Attorney,X,"Search results seem less relevant than expected.","Anyone else seeing this?","@LexisNexis",61,5,"#LegalResearch",52
+P022,Product Issue,Corporate User,LinkedIn,"Could use more advanced filtering options.","Current search experience is limited.","@LexisNexis",54,6,"#ProductFeedback",54
+P023,Product Issue,Legal Analyst,Facebook,"Some guidance notes appear outdated.","Needs refresh.","@LexisNexis",49,4,"#LegalContent",50
+P024,Product Issue,Lawyer,X,"Mobile experience could be improved.","Desktop works better.","@LexisNexis",57,5,"#LegalTech",51
+P025,Product Issue,Corporate Counsel,LinkedIn,"Would like stronger AI-assisted recommendations.","Potential enhancement.","@LexisNexis",73,8,"#AIForLegal",58
+P026,Sales Enquiry,Procurement Manager,LinkedIn,"Interested in enterprise pricing for Practical Guidance.","Can someone contact me?","@LexisNexisSales",112,16,"#LegalTechnology",96
+P027,Sales Enquiry,General Counsel,X,"Looking for a product demo next week.","Need evaluation information.","@LexisNexisSales",95,12,"#LegalOps",99
+P028,Sales Enquiry,Legal Director,LinkedIn,"Does anyone know licensing costs for a 100-user deployment?","Budget planning underway.","@LexisNexisSales",88,10,"#LegalManagement",94
+P029,Upsell/Cross Sell,Corporate Counsel,LinkedIn,"Currently using Practical Guidance. Interested in learning about Lex Machina integration.","Would like a demo.","@LexisNexis",124,17,"#LegalAnalytics #CrossSell",97
+P030,Upsell/Cross Sell,Compliance Officer,X,"We use Practical Guidance today. Curious whether Nexis Dossier could support our investigations team.","Looking for recommendations.","@LexisNexis",108,14,"#DueDiligence #Upsell",95
+PostID,Category,UserType,Platform,Post,Comment,Mention,Likes,Shares,Hashtags,LeadScore
+P031,Lead Generation,Legal Director,LinkedIn,"Our legal team is spending too much time searching for precedents and compliance updates. Looking for recommendations.","Interested in seeing product comparisons.","@LexisNexis",118,15,"#LegalResearch #LegalOps",93
+P032,Lead Generation,Corporate Counsel,X,"Evaluating knowledge management solutions for a growing in-house legal team.","Would appreciate vendor recommendations.","@LegalTechReview",92,11,"#CorporateCounsel #LegalTech",90
+P033,Lead Generation,Law Firm Partner,LinkedIn,"Planning to modernize legal workflows this year. What platforms are delivering measurable ROI?","Looking for real-world experiences.","@LexisNexis",135,18,"#LawFirmManagement",95
+P034,Lead Generation,Compliance Manager,Facebook,"Seeking tools that simplify compliance tracking across multiple jurisdictions.","Current process is inefficient.","@LexisNexis",76,7,"#Compliance #RegTech",89
+P035,Lead Generation,Associate Attorney,X,"Need a practical legal guidance platform for faster contract drafting and review.","Interested in demos.","@LexisNexis",64,6,"#Contracts #LegalTechnology",87
+P036,Lead Generation,General Counsel,LinkedIn,"Reviewing our legal technology stack before next year's budget cycle.","Looking at research and drafting solutions.","@LexisNexis",141,19,"#LegalInnovation",97
+P037,New Opportunity Generation,Legal Influencer,LinkedIn,"Several legal departments have asked me about practical legal guidance solutions this month.","Interesting demand trend.","@LegalTechNews",181,28,"#LegalTech #Innovation",82
+P038,New Opportunity Generation,Consultant,X,"Noticing increased demand for legal workflow automation among mid-sized enterprises.","Strong market opportunity.","@LegalInnovation",102,12,"#DigitalTransformation",80
+P039,New Opportunity Generation,Corporate Advisor,LinkedIn,"Clients are asking for better legal knowledge platforms as teams scale globally.","Growing interest area.","@LexisNexis",95,11,"#LegalOperations",84
+P040,Customer Query,Attorney,LinkedIn,"Does LexisNexis Practical Guidance include international arbitration content?","Trying to understand coverage.","@LexisNexis",51,5,"#Arbitration #LegalResearch",67
+P041,Customer Query,Paralegal,X,"Can Practical Guidance be accessed through mobile devices securely?","Need details before adoption.","@LexisNexis",39,3,"#LegalTech",62
+P042,Customer Query,Corporate Counsel,LinkedIn,"How long does implementation usually take for enterprise customers?","Planning timelines.","@LexisNexis",73,8,"#LegalOperations",71
+P043,Customer Query,Legal Analyst,Facebook,"Does the platform offer guidance on ESG compliance requirements?","Researching options.","@LexisNexis",48,4,"#ESG #Compliance",68
+P044,Customer Query,Attorney,X,"Can anyone share experiences using Practical Guidance for M&A transactions?","Looking for references.","@LexisNexis",56,5,"#MergersAndAcquisitions",70
+P045,Customer Query,Legal Ops Manager,LinkedIn,"Is there integration support for document management platforms?","Need technical information.","@LexisNexis",79,10,"#LegalTechIntegration",73
+P046,Service Issue,Corporate User,X,"Having trouble accessing certain training modules today.","Submitted a support ticket.","@LexisNexisSupport",42,3,"#CustomerSupport",46
+P047,Service Issue,Attorney,LinkedIn,"Support response took longer than expected for a licensing query.","Waiting for an update.","@LexisNexisSupport",58,4,"#ServiceExperience",49
+P048,Service Issue,Law Firm Administrator,Facebook,"Onboarding materials were difficult to locate during rollout.","Could be improved.","@LexisNexisSupport",44,3,"#TrainingSupport",45
+P049,Service Issue,Compliance Officer,X,"Scheduled product training was postponed unexpectedly.","Need a new schedule.","@LexisNexisSupport",37,2,"#CustomerSuccess",43
+P050,Service Issue,Legal Analyst,LinkedIn,"Experiencing intermittent authentication issues.","Anyone else affected?","@LexisNexisSupport",61,5,"#PlatformSupport",50
+P051,Product Issue,Corporate Counsel,X,"Would like more AI-powered recommendations within search results.","Potential enhancement opportunity.","@LexisNexis",72,7,"#LegalAI",59
+P052,Product Issue,Attorney,LinkedIn,"The search filters could provide more granular controls.","Useful enhancement.","@LexisNexis",67,6,"#ProductFeedback",55
+P053,Product Issue,Legal Researcher,Facebook,"Some practice notes appear duplicated in search results.","Needs refinement.","@LexisNexis",52,4,"#SearchExperience",51
+P054,Product Issue,Paralegal,X,"Navigation feels complex for first-time users.","Learning curve is noticeable.","@LexisNexis",48,3,"#UserExperience",50
+P055,Product Issue,Legal Operations Manager,LinkedIn,"Would like expanded content for emerging AI regulations.","Growing need.","@LexisNexis",81,9,"#AIRegulation",60
+P056,Sales Enquiry,Procurement Lead,LinkedIn,"Seeking pricing information for a 250-user deployment.","Can someone reach out?","@LexisNexisSales",132,18,"#EnterpriseSoftware",97
+P057,Sales Enquiry,General Counsel,X,"Interested in scheduling a demonstration for our legal department.","Looking at solutions this quarter.","@LexisNexisSales",104,14,"#LegalTechnology",99
+P058,Sales Enquiry,Legal Director,LinkedIn,"Evaluating vendors for legal research modernization. Looking for enterprise licensing details.","Need proposal information.","@LexisNexisSales",119,16,"#RFP #LegalOps",96
+P059,Upsell/Cross Sell,Corporate Counsel,LinkedIn,"Current Practical Guidance user. Interested in learning how Lex Machina complements litigation strategy.","Would like case studies.","@LexisNexis",126,17,"#LitigationAnalytics #CrossSell",96
+P060,Upsell/Cross Sell,Compliance Director,X,"Using Practical Guidance today and evaluating Nexis Dossier for investigations and due diligence.","Looking for integration details.","@LexisNexis",111,13,"#DueDiligence #RiskManagement",95
+PostID,Category,UserType,Platform,Post,Comment,Mention,Likes,Shares,Hashtags,LeadScore
+P061,Lead Generation,Deputy General Counsel,LinkedIn,"We're exploring legal knowledge platforms that can help standardize legal work across global teams.","Interested in implementation experiences.","@LexisNexis",138,19,"#LegalOps #KnowledgeManagement",94
+P062,Lead Generation,Corporate Attorney,X,"Our contract review cycle is taking too long. Looking for solutions that improve drafting efficiency.","Open to recommendations.","@LexisNexis",91,12,"#ContractManagement #LegalTech",90
+P063,Lead Generation,Legal Operations Director,LinkedIn,"Preparing a business case for legal technology investments next quarter.","Need measurable ROI examples.","@LegalInnovation",124,17,"#LegalTransformation",93
+P064,Lead Generation,Compliance Manager,Facebook,"Looking for a platform that simplifies regulatory tracking and legal guidance.","Current process is fragmented.","@LexisNexis",78,8,"#Compliance #RegTech",88
+P065,Lead Generation,Managing Partner,LinkedIn,"Evaluating legal research vendors before renewing existing contracts.","Interested in alternatives.","@LexisNexis",147,22,"#LegalResearch #LawFirm",97
+P066,Lead Generation,Corporate Legal Team Lead,X,"Need practical legal templates and checklists for a growing legal department.","Seeking peer recommendations.","@LexisNexis",83,9,"#CorporateCounsel #LegalOperations",89
+P067,New Opportunity Generation,Legal Technology Consultant,LinkedIn,"Several clients have recently requested legal workflow automation assessments.","Demand continues to increase.","@LegalTechNews",96,12,"#LegalInnovation",81
+P068,New Opportunity Generation,Industry Influencer,X,"Hearing more discussions about legal productivity platforms among in-house counsel.","Interesting market signal.","@LegalTechReview",189,31,"#LegalTechnology",84
+P069,New Opportunity Generation,Advisory Partner,LinkedIn,"Organizations expanding internationally are actively seeking legal guidance solutions.","Emerging opportunity area.","@LexisNexis",102,14,"#GlobalCompliance",82
+P070,Customer Query,Attorney,LinkedIn,"Does Practical Guidance offer content specific to privacy regulations such as GDPR and CCPA?","Need clarity before evaluation.","@LexisNexis",62,6,"#PrivacyLaw #Compliance",69
+P071,Customer Query,Legal Researcher,X,"Can users customize alerts for legal developments and regulatory changes?","Looking for workflow automation.","@LexisNexis",47,4,"#LegalResearch",66
+P072,Customer Query,Corporate Counsel,LinkedIn,"How frequently are legal templates reviewed and updated?","Important for compliance purposes.","@LexisNexis",76,8,"#LegalTemplates",72
+P073,Customer Query,Paralegal,Facebook,"Does the platform provide jurisdiction-specific guidance for employment law?","Researching options.","@LexisNexis",54,5,"#EmploymentLaw",68
+P074,Customer Query,Legal Ops Manager,X,"Can Practical Guidance integrate with Microsoft 365 and document repositories?","Need technical details.","@LexisNexis",69,7,"#LegalTechIntegration",74
+P075,Customer Query,Associate Lawyer,LinkedIn,"Is there training available for new users during onboarding?","Evaluating adoption requirements.","@LexisNexis",58,5,"#CustomerSuccess",65
+P076,Service Issue,Corporate Counsel,X,"Our team experienced login issues during a training session today.","Looking for updates.","@LexisNexisSupport",44,3,"#TechnicalSupport",46
+P077,Service Issue,Legal Administrator,LinkedIn,"Waiting for a response regarding user provisioning requests.","Hope to resolve soon.","@LexisNexisSupport",63,5,"#CustomerSupport",48
+P078,Service Issue,Compliance Officer,Facebook,"The onboarding process for new users took longer than anticipated.","Room for improvement.","@LexisNexisSupport",51,4,"#CustomerExperience",45
+P079,Service Issue,Attorney,X,"Training webinar registration link was not working this morning.","Unable to join session.","@LexisNexisSupport",39,2,"#TrainingSupport",42
+P080,Service Issue,Legal Team Lead,LinkedIn,"Support team eventually resolved our issue, but response times could improve.","Constructive feedback.","@LexisNexisSupport",68,6,"#ServiceQuality",50
+
+P081,Product Issue,Attorney,LinkedIn,"Would like more advanced AI-assisted search recommendations.","Could improve discovery.","@LexisNexis",84,9,"#AIForLegal",61
+P082,Product Issue,Corporate User,X,"Some content categories are difficult to locate without multiple searches.","Navigation could be improved.","@LexisNexis",59,5,"#UserExperience",53
+P083,Product Issue,Legal Analyst,Facebook,"Search relevance varies significantly between practice areas.","Needs refinement.","@LexisNexis",56,4,"#SearchQuality",52
+P084,Product Issue,Paralegal,LinkedIn,"Would appreciate more customizable dashboards and saved views.","Helpful for productivity.","@LexisNexis",71,8,"#ProductEnhancement",57
+P085,Product Issue,Corporate Counsel,X,"The mobile experience still feels limited compared to desktop.","Potential improvement area.","@LexisNexis",66,6,"#MobileExperience",54
+P086,Sales Enquiry,Procurement Manager,LinkedIn,"Requesting enterprise licensing information for a multinational legal department.","Looking for vendor discussions.","@LexisNexisSales",145,21,"#EnterpriseLegal",98
+P087,Sales Enquiry,General Counsel,X,"Interested in scheduling a product demonstration for our leadership team.","Need availability next month.","@LexisNexisSales",117,15,"#ProductDemo",99
+P088,Sales Enquiry,Legal Operations Director,LinkedIn,"Preparing an RFP shortlist for legal guidance platforms.","Would like product information.","@LexisNexisSales",126,18,"#RFP #LegalTech",97
+P089,Upsell/Cross Sell,Corporate Counsel,LinkedIn,"Our team uses Practical Guidance extensively. Exploring Lex Machina for litigation intelligence.","Interested in use cases.","@LexisNexis",133,19,"#LitigationAnalytics #LegalAI",97
+P090,Upsell/Cross Sell,Risk Manager,X,"Looking at Nexis Dossier to complement our existing Practical Guidance deployment.","Need investigation capabilities.","@LexisNexis",116,14,"#DueDiligence #RiskManagement",95
+PostID,Category,UserType,Platform,Post,Comment,Mention,Likes,Shares,Hashtags,LeadScore
+P091,Lead Generation,Chief Legal Officer,LinkedIn,"Reviewing legal knowledge platforms to support our expanding global legal operations.","Looking for proven enterprise deployments.","@LexisNexis",156,24,"#LegalOps #EnterpriseLegal",96
+P092,Lead Generation,Senior Corporate Counsel,X,"Our legal team needs better access to practical legal guidance and templates.","Interested in vendor recommendations.","@LexisNexis",94,11,"#LegalResearch #CorporateCounsel",91
+P093,Lead Generation,Legal Operations Manager,LinkedIn,"Evaluating solutions that can reduce legal research costs and improve efficiency.","Seeking ROI benchmarks.","@LegalTechReview",128,16,"#LegalTransformation",93
+P094,Lead Generation,Compliance Director,Facebook,"Searching for a centralized legal guidance platform for compliance and risk teams.","Current tools are fragmented.","@LexisNexis",82,8,"#Compliance #RiskManagement",89
+P095,Lead Generation,Managing Counsel,LinkedIn,"Considering alternatives before our current legal research contract renewal.","Interested in market leaders.","@LexisNexis",148,20,"#LegalTechnology",97
+P096,Lead Generation,Legal Innovation Lead,X,"Looking for solutions that help attorneys draft contracts faster and more accurately.","Open to demonstrations.","@LexisNexis",87,10,"#ContractAutomation #LegalAI",90
+
+P097,New Opportunity Generation,Legal Technology Analyst,LinkedIn,"Noticing increasing demand for legal workflow automation among healthcare organizations.","Growing market segment.","@LegalInnovation",103,12,"#HealthLaw #LegalTech",81
+P098,New Opportunity Generation,Industry Influencer,X,"Legal departments are prioritizing productivity tools as budgets recover.","Interesting trend to watch.","@LegalTechDaily",201,34,"#LegalInnovation",84
+P099,New Opportunity Generation,Consulting Partner,LinkedIn,"Several clients have requested legal operations modernization assessments this quarter.","Strong opportunity pipeline.","@LexisNexis",111,15,"#LegalOperations",83
+
+P100,Customer Query,Corporate Counsel,LinkedIn,"Does Practical Guidance provide content for international trade and sanctions compliance?","Evaluating coverage areas.","@LexisNexis",73,8,"#TradeCompliance",71
+P101,Customer Query,Attorney,X,"Can users create custom workflows and save frequently used legal resources?","Need flexibility.","@LexisNexis",49,4,"#LegalProductivity",66
+P102,Customer Query,Legal Researcher,LinkedIn,"How extensive is the content library for intellectual property law?","Looking for details.","@LexisNexis",65,7,"#IntellectualProperty",69
+P103,Customer Query,Paralegal,Facebook,"Are there training certifications available for Practical Guidance users?","Interested in onboarding resources.","@LexisNexis",52,4,"#LegalTraining",64
+P104,Customer Query,Legal Operations Director,X,"Can Practical Guidance integrate with contract lifecycle management platforms?","Technical evaluation underway.","@LexisNexis",81,9,"#CLM #LegalTech",75
+P105,Customer Query,Associate Counsel,LinkedIn,"What reporting and usage analytics are available for administrators?","Need governance visibility.","@LexisNexis",61,6,"#LegalAnalytics",68
+
+P106,Service Issue,Attorney,X,"Unable to access certain practice notes this afternoon.","Has anyone received an update?","@LexisNexisSupport",46,3,"#PlatformIssue",45
+P107,Service Issue,Corporate Legal Manager,LinkedIn,"Still waiting for resolution on a content access request submitted last week.","Need assistance.","@LexisNexisSupport",69,5,"#CustomerSupport",49
+P108,Service Issue,Compliance Officer,Facebook,"Support ticket was reassigned multiple times before resolution.","Process could improve.","@LexisNexisSupport",55,4,"#CustomerExperience",46
+P109,Service Issue,Paralegal,X,"Experienced delays while downloading legal templates this morning.","Unexpected issue.","@LexisNexisSupport",41,2,"#TechnicalSupport",43
+P110,Service Issue,Legal Administrator,LinkedIn,"User provisioning requests are taking longer than expected.","Impacting onboarding timelines.","@LexisNexisSupport",72,6,"#ServiceManagement",50
+
+P111,Product Issue,Corporate Counsel,X,"Would like more advanced filtering options for complex legal research.","Potential enhancement request.","@LexisNexis",79,8,"#LegalResearch",58
+P112,Product Issue,Attorney,LinkedIn,"Search relevance is generally good but could improve for niche practice areas.","Constructive feedback.","@LexisNexis",74,7,"#ProductFeedback",55
+P113,Product Issue,Legal Analyst,Facebook,"The dashboard could benefit from additional personalization features.","Would improve usability.","@LexisNexis",58,5,"#UserExperience",54
+P114,Product Issue,Compliance Manager,X,"Need more content related to emerging AI governance regulations.","Growing business requirement.","@LexisNexis",88,10,"#AICompliance",61
+P115,Product Issue,Legal Researcher,LinkedIn,"Some cross-references between guidance documents appear outdated.","Needs review.","@LexisNexis",63,6,"#KnowledgeManagement",53
+
+P116,Sales Enquiry,Procurement Director,LinkedIn,"Interested in enterprise pricing and implementation services for Practical Guidance.","Looking for vendor discussions.","@LexisNexisSales",154,22,"#EnterpriseSoftware",98
+P117,Sales Enquiry,General Counsel,X,"Can someone arrange a demo focused on litigation and compliance workflows?","Evaluation in progress.","@LexisNexisSales",122,16,"#LegalTechnology",99
+P118,Sales Enquiry,Legal Operations Manager,LinkedIn,"Our organization is preparing an RFP for legal guidance solutions.","Would appreciate product information.","@LexisNexisSales",131,18,"#RFP #LegalOps",97
+
+P119,Upsell/Cross Sell,Corporate Counsel,LinkedIn,"Current Practical Guidance customer exploring Lex Machina for litigation analytics.","Interested in customer success stories.","@LexisNexis",141,20,"#LitigationAnalytics #CrossSell",97
+P120,Upsell/Cross Sell,Risk and Compliance Manager,X,"Using Practical Guidance today and evaluating Nexis Dossier for enhanced investigations.","Looking for integration examples.","@LexisNexis",118,15,"#DueDiligence #Investigations",95
+PostID,Category,UserType,Platform,Post,Comment,Mention,Likes,Shares,Hashtags,LeadScore
+P121,Lead Generation,Senior Legal Counsel,LinkedIn,"Our legal department is reviewing knowledge management platforms to improve attorney productivity.","Looking for recommendations from enterprise users.","@LexisNexis",162,25,"#LegalOps #KnowledgeManagement",96
+P122,Lead Generation,Corporate Attorney,X,"Searching for a practical legal guidance solution that helps with contract drafting and compliance updates.","Interested in peer feedback.","@LexisNexis",97,12,"#LegalTechnology #Contracts",91
+P123,Lead Generation,Legal Operations Director,LinkedIn,"Planning a legal technology refresh initiative this year. Which solutions are delivering measurable value?","Seeking implementation experiences.","@LegalTechReview",134,18,"#LegalTransformation",94
+P124,Lead Generation,Compliance Manager,Facebook,"Need a centralized platform for regulatory guidance across multiple jurisdictions.","Current process is too manual.","@LexisNexis",84,9,"#Compliance #RegTech",89
+P125,Lead Generation,Managing Partner,LinkedIn,"Evaluating alternatives to our existing legal research provider before renewal discussions begin.","Interested in leading platforms.","@LexisNexis",151,22,"#LegalResearch #LawFirmManagement",97
+P126,Lead Generation,General Counsel,X,"Our organization is growing rapidly and we need scalable legal guidance resources.","Looking for enterprise-grade solutions.","@LexisNexis",93,11,"#CorporateCounsel #LegalOps",92
+
+P127,New Opportunity Generation,Legal Industry Analyst,LinkedIn,"Demand for legal workflow automation continues to rise among multinational organizations.","Interesting growth segment.","@LegalInnovation",109,13,"#LegalInnovation #EnterpriseTech",82
+P128,New Opportunity Generation,Legal Influencer,X,"More in-house counsel teams are prioritizing legal knowledge platforms in their budgets.","Notable market trend.","@LegalTechDaily",214,35,"#LegalTechnology",85
+P129,New Opportunity Generation,Consulting Director,LinkedIn,"Several clients are requesting legal operations assessments tied to productivity improvements.","Strong opportunity area.","@LexisNexis",117,16,"#LegalOperations #Consulting",84
+
+P130,Customer Query,Corporate Counsel,LinkedIn,"Does Practical Guidance include resources for ESG reporting and sustainability regulations?","Looking for content details.","@LexisNexis",76,8,"#ESG #Compliance",70
+P131,Customer Query,Attorney,X,"Can administrators track usage metrics and adoption across legal teams?","Need reporting capabilities.","@LexisNexis",52,5,"#LegalAnalytics",67
+P132,Customer Query,Legal Researcher,LinkedIn,"Does the platform provide jurisdiction-specific guidance for international business transactions?","Evaluating global coverage.","@LexisNexis",69,7,"#InternationalLaw",71
+P133,Customer Query,Paralegal,Facebook,"How easy is it to onboard new users onto Practical Guidance?","Interested in training requirements.","@LexisNexis",55,4,"#LegalTraining",65
+P134,Customer Query,Legal Operations Manager,X,"Are there APIs available for integrating Practical Guidance with enterprise applications?","Need technical documentation.","@LexisNexis",83,9,"#APIs #LegalTech",75
+P135,Customer Query,Associate Counsel,LinkedIn,"What level of customer support is included with enterprise subscriptions?","Planning vendor evaluations.","@LexisNexis",64,6,"#CustomerSuccess",68
+
+P136,Service Issue,Attorney,X,"Experienced intermittent search delays during peak hours today.","Hoping for a quick resolution.","@LexisNexisSupport",48,3,"#PlatformPerformance",45
+P137,Service Issue,Legal Administrator,LinkedIn,"Still waiting for a response regarding content access permissions.","Need assistance from support.","@LexisNexisSupport",71,6,"#CustomerSupport",49
+P138,Service Issue,Compliance Officer,Facebook,"Training materials were temporarily unavailable during onboarding.","Issue resolved but worth noting.","@LexisNexisSupport",58,4,"#TrainingSupport",46
+P139,Service Issue,Corporate User,X,"Unable to access webinar recordings from a recent training session.","Looking for guidance.","@LexisNexisSupport",44,3,"#LearningResources",43
+P140,Service Issue,Legal Team Lead,LinkedIn,"Support eventually resolved our issue, but response times could improve during busy periods.","Constructive feedback.","@LexisNexisSupport",74,7,"#CustomerExperience",50
+
+P141,Product Issue,Corporate Counsel,X,"Would like more AI-powered recommendations based on recent research activity.","Potential enhancement.","@LexisNexis",82,8,"#LegalAI #ProductFeedback",59
+P142,Product Issue,Attorney,LinkedIn,"Search results are generally helpful, but advanced filtering could be expanded.","Feature request.","@LexisNexis",77,7,"#LegalResearch",56
+P143,Product Issue,Legal Analyst,Facebook,"The dashboard could provide more personalization options for different practice areas.","Would improve productivity.","@LexisNexis",61,5,"#UserExperience",54
+P144,Product Issue,Compliance Director,X,"Need more content focused on AI governance and emerging regulatory frameworks.","Growing area of interest.","@LexisNexis",91,11,"#AIGovernance #Compliance",62
+P145,Product Issue,Legal Researcher,LinkedIn,"Cross-linking between related guidance documents could be improved.","Would make navigation easier.","@LexisNexis",67,6,"#KnowledgeManagement",53
+
+P146,Sales Enquiry,Procurement Manager,LinkedIn,"Interested in pricing and implementation services for a 500-user deployment.","Can someone contact our team?","@LexisNexisSales",161,24,"#EnterpriseSoftware #LegalTech",99
+P147,Sales Enquiry,Chief Legal Officer,X,"Would like to schedule a product demonstration for our legal leadership team.","Evaluating vendors this quarter.","@LexisNexisSales",129,17,"#ProductDemo #LegalOps",99
+P148,Sales Enquiry,Legal Operations Director,LinkedIn,"Preparing an RFP for legal knowledge and research platforms. Looking for product details.","Interested in enterprise capabilities.","@LexisNexisSales",138,19,"#RFP #LegalTechnology",98
+
+P149,Upsell/Cross Sell,Corporate Counsel,LinkedIn,"Our team uses Practical Guidance extensively and is now evaluating Lex Machina for litigation analytics.","Looking for customer success examples.","@LexisNexis",146,21,"#LitigationAnalytics #CrossSell",97
+P150,Upsell/Cross Sell,Risk Manager,X,"Current Practical Guidance customer interested in Nexis Dossier for investigations and third-party risk reviews.","Would like integration information.","@LexisNexis",123,16,"#DueDiligence #RiskManagement #Upsell",96

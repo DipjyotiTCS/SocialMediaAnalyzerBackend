@@ -1,0 +1,13 @@
+canonical_sentiments:
+  positive:
+    label: "Positive"
+    aliases:
+      - "Positive"
+  neutral:
+    label: "Neutral"
+    aliases:
+      - "Neutral"
+  negative:
+    label: "Negative"
+    aliases:
+      - "Negative"
